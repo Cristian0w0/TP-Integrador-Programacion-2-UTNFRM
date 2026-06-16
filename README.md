@@ -1,4 +1,4 @@
-# TP-Integrador-Programacion-2-UTNFRM
+# TP Integrador de Programacion-2 UTN-FRM
 # Sistema de Gestión de Pedidos - Food Store
 
 ## Descripción
